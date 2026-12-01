@@ -1,5 +1,5 @@
 node_modules
 .vscode-test/
 *.vsix
-config.bat
 backend/.env
+config.bat
